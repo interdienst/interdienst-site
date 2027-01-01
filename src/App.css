@@ -724,3 +724,30 @@ header .phone,
   margin: 10px auto 0;
   line-height: 1.4;
 }
+/* MOBILE HEADER */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    padding: 15px 20px;
+    gap: 15px;
+  }
+
+  .logo img {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .nav {
+    display: none;
+  }
+
+  .header-right {
+    width: 100%;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .phone {
+    font-size: 18px;
+    white-space: nowrap;
+  }

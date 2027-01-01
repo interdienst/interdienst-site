@@ -354,31 +354,4 @@ export default function App() {
        </a>
     </div>
   )
-}<div className="location">
-
-  <h2>Unser Standort</h2>
-
-  <div className="location-content">
-
-    <div className="location-info">
-      <p><strong>Adresse:</strong><br />Elsdorf, Deutschland</p>
-
-      <p><strong>WhatsApp:</strong><br />+49 1577 1506638</p>
-
-      <p><strong>E-Mail:</strong><br />interdienst@gmail.com</p>
-    </div>
-
-    <div className="location-map">
-      <iframe
-        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2510.9516949288987!2d6.6269!3d50.9194!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47bf7d4c4c4c4c4d%3A0x4c4c4c4c4c4c4c4c!2sElsdorf%2C%20Germany!5e0!3m2!1sen!2sde!4v1234567890"
-        width="100%"
-        height="400"
-        style={{ border: 0 }}
-        allowFullScreen=""
-        loading="lazy"
-      />
-    </div>
-
-  </div>
-
-</div>
+}

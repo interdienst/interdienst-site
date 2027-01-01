@@ -230,7 +230,7 @@ export default function App() {
         </div>
       </section>
 
-      <section className="info-section">
+     <section className="info-section info-grid">
 
         <div className="why">
 

@@ -327,7 +327,7 @@ export default function App() {
       ></iframe>
     </div>
   </div>
-  </div>
+
  <footer className="footer">
   <div className="footer-left">
     © 2015 Interdienst Innenausbau

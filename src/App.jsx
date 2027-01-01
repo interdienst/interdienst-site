@@ -328,8 +328,7 @@ export default function App() {
     </div>
   </div>
   </div>
- <footer
-        className="footer">
+ <footer className="footer">
   <div className="footer-left">
     © 2015 Interdienst Innenausbau
   </div>

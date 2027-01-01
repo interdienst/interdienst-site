@@ -284,8 +284,8 @@ export default function App() {
           </div>
 
         </div>
-      
-     </div>        <div className="location" id="contact">
+      </section>          
+      <div className="location" id="contact">
 
   
 

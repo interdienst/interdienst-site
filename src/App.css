@@ -649,11 +649,11 @@ body{
 }
 /* Three-column layout: Why, Reviews, Location */
 .info-section.info-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-  align-items: stretch;
-  width: 100%;
+    display: grid;
+    grid-template-columns: 0.9fr 1.3fr 0.9fr;
+    gap: 24px;
+    align-items: stretch;
+    width: 100%;
 }
 
 .info-section.info-grid > .why,

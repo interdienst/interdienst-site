@@ -715,3 +715,12 @@ header .phone,
   flex-shrink: 0;
   margin-top: 8px;
 }
+.phone {
+  display: block;
+  font-size: 14px;
+  white-space: nowrap;
+  width: 100%;
+  text-align: center;
+  margin: 10px auto 0;
+  line-height: 1.4;
+}

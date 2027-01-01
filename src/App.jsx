@@ -284,7 +284,25 @@ export default function App() {
           </div>
 
         </div>
-<div className="location" id="contact">
+      <div className="projects" id="projects">
+        <span className="section-subtitle">Unsere Arbeit</span>
+        <h2>Unsere Projekte</h2>
+
+        <div className="projects-grid">
+          <div className="project-card">
+            <img src="/images/portfolio/badsanierung/20151031173810-EDIT.jpg" alt="Badsanierung" />
+            <h3>Badsanierung</h3>
+          </div>
+          <div className="project-card">
+            <img src="/images/portfolio/badsanierung/IMG_20220924_070949.jpg" alt="Badsanierung" />
+            <h3>Badsanierung</h3>
+          </div>
+          <div className="project-card">
+            <img src="/images/portfolio/badsanierung/IMG_20230525_131230.jpg" alt="Badsanierung" />
+            <h3>Badsanierung</h3>
+          </div>
+        </div>
+     </div>        <div className="location" id="contact">
 
   
 

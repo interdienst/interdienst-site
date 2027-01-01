@@ -327,7 +327,7 @@ export default function App() {
       ></iframe>
     </div>
   </div>
-   </section>
+  </div>
  <footer
         className="footer">
   <div className="footer-left">

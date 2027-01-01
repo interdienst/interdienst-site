@@ -284,7 +284,7 @@ export default function App() {
           </div>
 
         </div>
-      </section>          
+             
       <div className="location" id="contact">
 
   
@@ -327,7 +327,7 @@ export default function App() {
       ></iframe>
     </div>
   </div>
-
+</section>
  <footer className="footer">
   <div className="footer-left">
     © 2015 Interdienst Innenausbau

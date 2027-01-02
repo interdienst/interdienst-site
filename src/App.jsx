@@ -148,7 +148,13 @@ export default function App() {
 
           </div>
 
-          <a className="phone" href="tel:+4915771506638">
+         <a
+  className="phone"
+  href="tel:+4915771506638"
+  onClick={() => window.gtag?.('event', 'phone_click', {
+    method: 'phone'
+  })}
+>
             +49 1577 1506638
           </a>
 

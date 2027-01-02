@@ -766,3 +766,13 @@ header .phone,
   height: auto;
   object-fit: contain;
 }
+@media (max-width: 600px) {
+    .reviews-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .review-card {
+        min-height: auto;
+        padding: 18px;
+    }

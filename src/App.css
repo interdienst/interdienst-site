@@ -777,3 +777,30 @@ header .phone,
         padding: 18px;
     }
 }
+@media (max-width: 600px) {
+    .footer {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 22px 16px;
+        gap: 16px;
+        margin-top: 25px;
+    }
+
+    .footer-center {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .footer-right {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .footer a {
+        margin: 4px 0;
+    }
+}

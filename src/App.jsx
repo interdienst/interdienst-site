@@ -184,13 +184,16 @@ export default function App() {
             </a>
 
             <a
-              href="https://wa.me/4915771506638"
-              target="_blank"
-              className="secondary-btn"
-            >
-              {text.btn2}
-            </a>
-
+  href="https://wa.me/4915771506638"
+  target="_blank"
+  rel="noopener noreferrer"
+  className="secondary-btn"
+  onClick={() => window.gtag?.('event', 'whatsapp_click', {
+    method: 'whatsapp'
+  })}
+>
+  {text.btn2}
+</a>
           </div>
 
         </div>

@@ -320,7 +320,14 @@ export default function App() {
 
         <div className="detail-item">
           <strong>E-Mail:</strong>
-          <span>interdienst@gmail.com</span>
+          <a
+  href="mailto:interdienst@gmail.com"
+  onClick={() => window.gtag?.('event', 'email_click', {
+    method: 'email'
+  })}
+>
+  interdienst@gmail.com
+</a>
         </div>
 
       </div>
